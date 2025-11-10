@@ -1,0 +1,15 @@
+subdominio_backend=api.tudominio.com
+subdominio_frontend=crm.tudominio.com
+email_deploy=correo@tudominio.com
+empresa=MiEmpresa
+senha_deploy=__DEFINIR_NO_SERVIDOR__
+senha_master=__DEFINIR_NO_SERVIDOR__
+nome_titulo=miapp
+numero_suporte=__NUMERO_SOPORTE__
+facebook_app_id=__FACEBOOK_APP_ID__
+facebook_app_secret=__FACEBOOK_APP_SECRET__
+github_token=__GITHUB_TOKEN__
+repo_url=https://github.com/usuario/repositorio.git
+proxy=nginx
+backend_port=8080
+frontend_port=3000
